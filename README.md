@@ -11,7 +11,7 @@ The project is divided into four primary implementation strategies:
 * **Case IV**: Models a full cylinder with a high-conductivity contrast ($K = 10^6$) in the inner well region ($\Omega_w$) compared to the soil ($\Omega_o$), with extraction applied via a Neumann condition on the top surface ($\Gamma_e$) .
 
 ## Key Findings
-* **Convergence Rates**: Numerical results for Case I and II confirm theoretical optimal rates, with $L^2$ error convergence $pprox 1.9$ and $H^1$ error convergence $pprox 0.98$ .
+* **Convergence Rates**: Numerical results for Case I and II confirm theoretical optimal rates, with $L^2$ error convergence pprox 1.9 and $H^1$ error convergencepprox 0.98 .
 * **Singularity Handling**: Case III demonstrated superior precision for small-radius wells, outperforming Case I by 10-20x through "singularity regularization" via volume sources .
 * **Numerical Stability**: Case IV revealed significant implementation challenges, where extreme conductivity contrasts led to ill-conditioned systems and required specialized solver considerations .
 
